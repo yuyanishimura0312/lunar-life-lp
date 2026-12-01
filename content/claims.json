@@ -1,0 +1,59 @@
+{
+ "_note": "2026-12-01 に照合した LP の主張（lunar-life-db の deliverables/2026-12-01/data/lp_claims_checked.json）のうち、判定が supported / partially_supported で、根拠の一文が取得した本文と機械照合できたもの（exact / normalized）だけを載せる。lp02（温度）・lp09（ナノ相の鉄）・lp11（嫦娥4号）・lp12（ISS 搭載製品）は一文の機械照合が通っていないので載せていない。 2026-12-01 の主張の規律レビューを受けて、根拠の一文に数値や語が無い文（lp06 の吸入許容値 0.3 mg/m³、lp07 の「総量は未確定」、lp10 の「56年ぶり」）も外した。",
+ "facts": [
+  {
+   "id": "lp01",
+   "value": "1/6 G",
+   "label": "重力",
+   "text": "月面の重力は、地球の6分の1です。",
+   "source": "ESA「Moon facts – Gravity」",
+   "url": "https://www.esa.int/media/moon-facts-gravity"
+  },
+  {
+   "id": "lp03",
+   "value": "29.5 days",
+   "label": "月の1日",
+   "text": "月面での1日（平均太陽日）は、地球の約29.5日にあたります。",
+   "source": "NASA Scientific Visualization Studio",
+   "url": "https://svs.gsfc.nasa.gov/12739/"
+  },
+  {
+   "id": "lp05",
+   "value": "384,400 km",
+   "label": "地球からの距離",
+   "text": "地球から月までの距離は、平均で約384,400 km です。",
+   "source": "NASA Space Place",
+   "url": "https://spaceplace.nasa.gov/moon-distance/en/"
+  },
+  {
+   "id": "lp04",
+   "value": "1.3 sec",
+   "label": "通信",
+   "text": "電波が月から地球に届くまでに、約1.3秒かかります。",
+   "source": "ESA",
+   "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/How_to_capture_Moon_landing_videos_from_grainy_to_HD"
+  },
+  {
+   "id": "lp08",
+   "value": "12 / 12",
+   "label": "月の塵",
+   "text": "月面に降り立った12人全員が、くしゃみや鼻づまりなど花粉症に似た症状を報告しました。",
+   "source": "ESA「Ten things you didn’t know about the Moon – Dangerous lunar dust」",
+   "url": "https://www.esa.int/media/ten-things-you-didn-t-know-about-the-moon-dangerous-lunar-dust"
+  },
+  {
+   "id": "lp07",
+   "value": "H₂O",
+   "label": "水氷",
+   "text": "月の南極と北極で、氷の存在が確認されています。",
+   "source": "NASA JPL「Ice Confirmed at the Moon's Poles」",
+   "url": "https://www.jpl.nasa.gov/news/ice-confirmed-at-the-moons-poles/"
+  }
+ ],
+ "plan": {
+  "id": "lp10",
+  "text": "NASA は、Artemis 計画の最初の月面着陸を2028年初めに目標としています（2026-12-01 に取得した NASA のページによる。計画は変わることがあります）。",
+  "source": "NASA「Artemis IV」",
+  "url": "https://www.nasa.gov/event/artemis-iv/"
+ }
+}
