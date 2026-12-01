@@ -85,7 +85,7 @@ def main():
 </section>
 <section class="sec kit" id="kit">
   <div class="in two">
-    <article class="frame"><p class="lab"><span class="en">Guidebook</span>ガイドブック</p><h3>{E(T["guidebook"]["title"])}</h3><p>{E(T["guidebook"]["text"])}</p><ol class="chap">{chapters}</ol><p class="state">{E(T["guidebook"]["state"])}</p></article>
+    <article class="frame"><p class="lab"><span class="en">Guidebook</span>ガイドブック</p><h3>{E(T["guidebook"]["title"])}</h3><p>{E(T["guidebook"]["text"])}</p><ol class="chap">{chapters}</ol><p class="cta"><a class="btn solid" href="{E(T["guidebook"]["download_url"])}" rel="noopener">{E(T["guidebook"]["download_label"])}</a></p></article>
     <article class="frame"><p class="lab"><span class="en">Database</span>リサーチデータベース</p><h3>{E(T["database"]["title"])}</h3><p>{E(f(T["database"]["text"]))}</p>
       <ul class="marks"><li><span class="mk c"></span><b>確認済み</b>{n_c} 件<small>題と要旨のすべてを、出典の一文が支えていると判定した記述</small></li><li><span class="mk p"></span><b>一部確認</b>{n_p} 件<small>組織名や年など一部が、出典の一文では確かめられていない記述</small></li></ul>
       <p class="cta"><a class="btn solid" href="{DB}">データベースを開く</a><a class="btn" href="{DB}method/">確かめ方と限界</a></p></article>
